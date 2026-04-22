@@ -1,0 +1,6 @@
+{
+  "/calculator/page": "app/calculator/page.js",
+  "/analytics/page": "app/analytics/page.js",
+  "/page": "app/page.js",
+  "/smart-scheduling/page": "app/smart-scheduling/page.js"
+}
